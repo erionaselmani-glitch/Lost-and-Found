@@ -12,9 +12,19 @@ Projekt i zhvilluar në gjuhën programuese **C++**, që mundëson regjistrimin 
 - C++
 - Git dhe GitHub
 
-## Ekzekutimi
+## Kompilimi dhe Ekzekutimi
 
+**Kompilimi:**
 ```bash
 g++ main.cpp ShtoSendinEHumbur.cpp ShtoSendinEGjetur.cpp GjejPerputhjet.cpp -o programi
 ```
 
+**Linux / macOS:**
+```bash
+./programi
+```
+
+**Windows (PowerShell):**
+```powershell
+.\programi.exe
+```
