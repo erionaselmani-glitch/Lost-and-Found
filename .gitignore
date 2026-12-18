@@ -1,0 +1,37 @@
+# Compiled executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Debugging files
+*.pdb
+*.ilk
+*.idb
+
+# Visual Studio files
+.vs/
+.vscode/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Code::Blocks files
+bin/
+obj/
+*.depend
+*.layout
+
+# CLion files
+cmake-build-*/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
